@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Positioning Lab</title>
-  <style type="text/css">
+    <style type="text/css">
     /* ---------------Box Sizing----------------- */
     html {
       box-sizing: border-box;
@@ -30,22 +30,40 @@
       width: 800px;
       margin-right: auto;
       margin-left: auto;
+      padding: 20px 0;
       text-shadow: 2px 2px #000;
+    }
+    #navy, #teal, #blue, #aqua, #footer {
+      width: 125px;
+      height: 125px;
     }
     #navy {
       background-color: #001f3f;
+      position: absolute;
+      top: 0;
+      left: 0;
     }
     #teal {
       background-color: #39CCCC;
+      position: absolute;
+      top: 0;
+      right: 0;
     }
     #blue {
       background-color: #0074D9;
+      position: absolute;
+      bottom: 0;
+      left: 0;
     }
     #aqua {
       background-color: #7FDBFF;
+      position: absolute;
+      bottom: 0;
+      right: 0;
     }
     #footer {
       background-color: #666;
+      margin: 0 auto;
     }
     h1 {
       color: #000;
@@ -53,6 +71,7 @@
       padding: 50px;
     }
   </style>
+
 </head>
 
 <body>
