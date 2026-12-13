@@ -8,8 +8,8 @@ document.addEventListener('DOMContentLoaded', () => {
         body.classList.toggle('dark-theme', isDark);
         themeToggleBtn.setAttribute('aria-pressed', String(isDark));
         themeToggleBtn.textContent = isDark 
-            ? 'Switch to Day Zone (Light Mode)' 
-            : 'Switch to Night Zone (Dark Mode)';
+            ? 'Switch to Light Mode' 
+            : 'Switch to Dark Mode';
     };
 
     const savedTheme = localStorage.getItem('sonic-page-theme');
